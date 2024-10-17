@@ -36,7 +36,7 @@ By the key `--o` user must provide the path to output directory (it will be crea
 
 ### Second run
 
-We can adjust the dpi of the resulted heatmap by using `--dpi` key
+We can adjust the dpi of the resulted heatmap by using `--dpi` key<br>
 300 dpi is used by default
 
 **_Input_**
@@ -48,7 +48,7 @@ KEGGaNOG --i out.emapper.annotations --o output --dpi 600 --n '$\it{Lpb. plantar
 ### Third run
 
 We can adjust the sample name by using `--n` key<br>
-It supports regular expressions, so to make some words in italics (like this: *Lpb. plantarum* IS-10506) please use `$\it{Lpb. plantarum}$ IS-10506`
+It supports regular expressions, so to make some words in italics (like this: *Lpb. plantarum* IS-10506) please use `$\it{Lpb. plantarum}$ IS-10506`<br>
 'SAMPLE' is the default sample name
 
 **_Input_**
