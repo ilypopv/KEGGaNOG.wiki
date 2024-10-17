@@ -28,7 +28,7 @@ Then we run `KEGGaNOG`
 **_Input_**
 
 ```
-KEGGaNOG --i out.emapper.annotations --o output --n '$\it{Lpb. plantarum}$ IS-10506'
+KEGGaNOG --i out.emapper.annotations --o output
 ```
 
 By the key `--i` user must provide the input (`eggNOG-mapper` output file)
@@ -42,7 +42,7 @@ We can adjust the dpi of the resulted heatmap by using `--dpi` key<br>
 **_Input_**
 
 ```
-KEGGaNOG --i out.emapper.annotations --o output --dpi 600 --n '$\it{Lpb. plantarum}$ IS-10506'
+KEGGaNOG --i out.emapper.annotations --o output --dpi 600
 ```
 
 ### Third run
