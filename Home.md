@@ -36,7 +36,7 @@ By the key `--o` user must provide the path to output directory (it will be crea
 
 The resulted figure:
 
-<img src='https://github.com/iliapopov17/KEGGaNOG/blob/main/demo_data/fisrt_demo.png' width="50%">
+<img src='https://github.com/iliapopov17/KEGGaNOG/blob/main/demo_data/fisrt_demo.png' width="100%">
 
 ### Second run
 
@@ -51,7 +51,7 @@ KEGGaNOG --i out.emapper.annotations --o output --dpi 600
 
 The resulted figure:
 
-<img src='https://github.com/iliapopov17/KEGGaNOG/blob/main/demo_data/second_demo.png' width="50%">
+<img src='https://github.com/iliapopov17/KEGGaNOG/blob/main/demo_data/second_demo.png' width="100%">
 
 ### Third run
 
@@ -67,4 +67,4 @@ KEGGaNOG --i out.emapper.annotations --o output --dpi 600 --n '$\it{Lpb. plantar
 
 The resulted figure:
 
-<img src='https://github.com/iliapopov17/KEGGaNOG/blob/main/demo_data/final_demo.png' width="50%">
+<img src='https://github.com/iliapopov17/KEGGaNOG/blob/main/demo_data/final_demo.png' width="100%">
