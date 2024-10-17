@@ -34,6 +34,10 @@ KEGGaNOG --i out.emapper.annotations --o output
 By the key `--i` user must provide the input (`eggNOG-mapper` output file)
 By the key `--o` user must provide the path to output directory (it will be created if it does not exist)
 
+The resulted figure:
+
+<img src='https://github.com/iliapopov17/KEGGaNOG/blob/main/demo_data/fisrt_demo.png' width="50%">
+
 ### Second run
 
 We can adjust the dpi of the resulted heatmap by using `--dpi` key<br>
@@ -44,6 +48,10 @@ We can adjust the dpi of the resulted heatmap by using `--dpi` key<br>
 ```
 KEGGaNOG --i out.emapper.annotations --o output --dpi 600
 ```
+
+The resulted figure:
+
+<img src='https://github.com/iliapopov17/KEGGaNOG/blob/main/demo_data/second_demo.png' width="50%">
 
 ### Third run
 
@@ -56,3 +64,7 @@ It supports regular expressions, so to make some words in italics (like this: *L
 ```
 KEGGaNOG --i out.emapper.annotations --o output --dpi 600 --n '$\it{Lpb. plantarum}$ IS-10506'
 ```
+
+The resulted figure:
+
+<img src='https://github.com/iliapopov17/KEGGaNOG/blob/main/demo_data/final_demo.png' width="50%">
