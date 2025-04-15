@@ -80,7 +80,7 @@ kgnbar.plotfig()
 
 ![image](https://github.com/user-attachments/assets/81d69bef-f69c-4960-b2d3-73e348e3853a)
 
-`kgn.barplot()` returns an object containing the boxplot figure and axis, so, user is able to further customize its plot!<br>
+`kgn.barplot()` returns an object containing the barplot figure and axis, so, user is able to further customize its plot!<br>
 E.g. user wants to divide pathways with completeness > 0.5 and < 0.5:
 ```python
 kgnbar.ax.axvline(0.5, color="red", linestyle="--")
