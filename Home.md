@@ -110,6 +110,7 @@ As the demo data for this usage guide `eggNOG-mapper` output of:
 - *Sorangium cellulosum* So0157-2 — SoCe
 - *Staphylococcus carnosus subsp. carnosus* TM300 — StaCa
 - *Thermotoga maritima* MSB8 — TheMa<br>
+
 are used<br>
 
 The demo has been already downloaded (if not — run the code below)
