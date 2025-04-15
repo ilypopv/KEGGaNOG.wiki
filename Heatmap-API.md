@@ -110,7 +110,7 @@ kgnheat.plotfig()
 
 **Sample output**:
 
-<img src="https://github.com/user-attachments/assets/444ccdcd-afe6-4e73-967f-609080a9cac8" alt="heatmap_figure" width="600"/>
+<img src="https://github.com/user-attachments/assets/34386078-4408-4b6e-bc43-6fa3fe10afa1" alt="heatmap_figure" width="600"/>
 
 For saving a plot please use:
 
