@@ -53,8 +53,10 @@ The object includes `.plotfig()` and `.savefig()` methods for convenience.
 
 First, run `KEGGaNOG` in single-sample mode
 
+> Where to get demo data? [Here](https://github.com/iliapopov17/KEGGaNOG/wiki)
+
 ```
-! KEGGaNOG -i some_data/sample.emapper.annotations -o KEGGaNOG_single_output
+! KEGGaNOG -i demo_data/LaPla/LaPla.emapper.annotations -o KEGGaNOG_single_output
 ```
 
 Then user can easily build a `barplot` on `KEGGaNOG` output
