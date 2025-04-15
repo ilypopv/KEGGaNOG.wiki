@@ -57,7 +57,7 @@ The object includes `.plotfig()` and `.savefig()` methods for convenience.
 
 ## USAGE EXAMPLE
 
-First, run `KEGGaNOG` on multiple samples
+First, run `KEGGaNOG` in multi-sample mode
 
 ```
 ! KEGGaNOG -M -i some_data/listFile.txt -o KEGGaNOG_multi_output
