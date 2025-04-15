@@ -99,5 +99,5 @@ kgnradar.plotfig()
 To save the plot:
 
 ```python
-kgnradar.savefig("radar_plot.png", dpi=600)
+kgnradar.savefig("pic_name.png", dpi=600)
 ```
