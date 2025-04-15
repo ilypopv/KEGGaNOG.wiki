@@ -59,8 +59,10 @@ The object includes `.plotfig()` and `.savefig()` methods for convenience.
 
 First, run `KEGGaNOG` in multi-sample mode
 
+> Where to get demo data? [Here](https://github.com/iliapopov17/KEGGaNOG/wiki)
+
 ```
-! KEGGaNOG -M -i some_data/listFile.txt -o KEGGaNOG_multi_output
+! KEGGaNOG -M -i demo_data/listFile.txt -o KEGGaNOG_multi_output
 ```
 
 Then You can easily build a `boxplot` on `KEGGaNOG` output
