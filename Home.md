@@ -15,9 +15,8 @@ pip install kegganog
 ```
 
 ```
-KEGGaNOG by Ilia V. Popov
-usage: KEGGaNOG [-h] [-M] -i INPUT -o OUTPUT [-dpi DPI] [-c COLOR] [-n NAME]
-                [-g] [-V]
+usage: KEGGaNOG [-h] [-M] -i INPUT -o OUTPUT [-overwrite] [-dpi DPI]
+                [-c COLOR] [-n NAME] [-g] [-V]
 
 KEGGaNOG: Link eggNOG-mapper and KEGG-Decoder for pathway visualization.
 
@@ -30,6 +29,8 @@ options:
                         Path to eggNOG-mapper annotation file
   -o OUTPUT, --output OUTPUT
                         Output folder to save results
+  -overwrite, --overwrite
+                        Overwrite the output directory if it already exists
   -dpi DPI, --dpi DPI   DPI for the output image (default: 300)
   -c COLOR, --color COLOR, --colour COLOR
                         Cmap for seaborn heatmap. Recommended options: Greys,
