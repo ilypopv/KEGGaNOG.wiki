@@ -100,16 +100,16 @@ The resulted figure:
 ### `Multi` MODE
 
 As the demo data for this usage guide `eggNOG-mapper` output of:
-- *Acidilobus saccharovorans* 345-15
-- *Bacillus subtilis subsp. subtilis str.* 168
-- *Bacteroides thetaiotaomicron* VPI-5482
-- *Clostridium acetobutylicum* ATCC 824
-- *Lactiplantibacillus plantarum strain* IS-10506
-- *Meiothermus ruber* DSM 1279
-- *Pseudomonas putida* KT2440
-- *Sorangium cellulosum* So0157-2
-- *Staphylococcus carnosus subsp. carnosus* TM300
-- *Thermotoga maritima* MSB8
+- *Acidilobus saccharovorans* 345-15 — AciSa
+- *Bacillus subtilis subsp. subtilis str.* 168 — BaSu
+- *Bacteroides thetaiotaomicron* VPI-5482 — BaThe
+- *Clostridium acetobutylicum* ATCC 824 — CloAce
+- *Lactiplantibacillus plantarum strain* IS-10506 — LaPla
+- *Meiothermus ruber* DSM 1279 — MeRu
+- *Pseudomonas putida* KT2440 — PsePu
+- *Sorangium cellulosum* So0157-2 — SoCe
+- *Staphylococcus carnosus subsp. carnosus* TM300 — StaCa
+- *Thermotoga maritima* MSB8 — TheMa<br>
 are used<br>
 
 The demo has been already downloaded (if not — run the code below)
