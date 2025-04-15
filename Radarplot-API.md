@@ -1,5 +1,5 @@
 
-# `radarplot` FUNCTION
+# `Radarplot` FUNCTION
 
 This API provides a function to create a radar plot from `KEGGaNOG` multi-sample output. It visualizes completeness values of selected pathways across multiple samples in a circular (radial) format.
 
