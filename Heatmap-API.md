@@ -48,7 +48,7 @@ First, run `KEGGaNOG` in single-sample mode:
 > Where to get demo data? [Here](https://github.com/iliapopov17/KEGGaNOG/wiki)
 
 ```
-! KEGGaNOG KEGGaNOG_single_output -o KEGGaNOG_single_output
+! KEGGaNOG -i demo_data/LaPla/LaPla.emapper.annotations -o KEGGaNOG_single_output
 ```
 
 Then generate a full heatmap of pathway completeness<br>
