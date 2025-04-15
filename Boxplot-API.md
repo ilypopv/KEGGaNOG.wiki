@@ -89,7 +89,7 @@ kgnbox.plotfig()
 ![image](https://github.com/user-attachments/assets/f98fd993-20b7-4b00-b203-83b40fe35f9c)
 
 `kgn.boxplot()` returns an object containing the boxplot figure and axis, so, user is able to further customize its plot!<br>
-E.g. user wants to work only with samples that have all pathways completeness IQR > 0.3:
+E.g. the user wants to visually highlight a completeness threshold of 0.3 across samples:
 
 ```python
 kgnbox.ax.axhline(0.3, color="red", linestyle="--", linewidth=1.5)
