@@ -100,7 +100,7 @@ df = df[["Function", "StaCa", "BaSu", "TheMa", "PsePu", "AciSa", "MeRu", "CloAce
 
 kgnheat = kgn.heatmap(
     df,
-    color="Greens"
+    color="Greens",
     group=False,
 )
 
