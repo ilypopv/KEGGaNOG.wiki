@@ -35,12 +35,12 @@ boxplot(df, ...)
 | `xticks_ha` | Horizontal alignment of X-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"center"` |
 | `xticks_fontsize` | Font size of X-axis ticks<br>**TYPE**: `float`<br>**DEFAULT**: `12.0` |
 | `xticks_color` | Font color of X-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"black"` |
-| `xtick_weight` | Font weight of X-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"` |
-| `xtick_style` | Font style of X-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"` |
+| `xticks_weight` | Font weight of X-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"` |
+| `xticks_style` | Font style of X-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"` |
 | `yticks_fontsize` | Font size of Y-axis ticks<br>**TYPE**: `float`<br>**DEFAULT**: `12.0` |
 | `yticks_color` | Font color of Y-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"black"` |
-| `ytick_weight` | Font weight of Y-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"` |
-| `ytick_style` | Font style of Y-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"` |
+| `yticks_weight` | Font weight of Y-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"` |
+| `yticks_style` | Font style of Y-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"` |
 | `grid` | Display grid<br>**TYPE**: `bool`<br>**DEFAULT**: `True` |
 | `grid_color` | Color of grid lines<br>**TYPE**: `str`<br>**DEFAULT**: `"grey"` |
 | `grid_linestyle` | Style of grid lines<br>**TYPE**: `str`<br>**DEFAULT**: `"--"` |
