@@ -29,12 +29,12 @@ This API provides a function to create a customizable horizontal barplot from `K
 |`ylabel_style` | Font style of Y-axis label<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"`
 |`xticks_fontsize` | Font size of X-axis ticks<br>**TYPE**: `float`<br>**DEFAULT**: `12.0`
 |`xticks_color` | Font color of X-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"black"`
-|`xtick_weight` | Font weight of X-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"`
-|`xtick_style` | Font style of X-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"`
+|`xticks_weight` | Font weight of X-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"`
+|`xticks_style` | Font style of X-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"`
 |`yticks_fontsize` | Font size of Y-axis ticks<br>**TYPE**: `float`<br>**DEFAULT**: `12.0`
 |`yticks_color` | Font color of Y-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"black"`
-|`ytick_weight` | Font weight of Y-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"`
-|`ytick_style` | Font style of Y-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"`
+|`yticks_weight` | Font weight of Y-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"`
+|`yticks_style` | Font style of Y-axis ticks<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"`
 |`grid` | Display grid<br>**TYPE**: `bool`<br>**DEFAULT**: `True`
 |`grid_linestyle` | Line style of grid lines<br>**TYPE**: `str`<br>**DEFAULT**: "--"
 |`grid_alpha` | Opacity of grid lines<br>**TYPE**: `float`<br>**DEFAULT**: 0.5
