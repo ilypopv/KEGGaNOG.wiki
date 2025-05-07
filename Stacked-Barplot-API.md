@@ -41,6 +41,7 @@ This API provides a function to create a stacked bar plot from `KEGGaNOG` multi-
 | `legend_loc` | Location of the legend<br>**TYPE**: `str`<br>**DEFAULT**: `"upper left"` |
 | `legend_bbox` | Manual anchor for legend box<br>**TYPE**: `Tuple[float, float]`<br>**DEFAULT**: `(1.05, 1)` |
 | `show_legend` | Whether to display legend<br>**TYPE**: `bool`<br>**DEFAULT**: `True` |
+| `background_color` | Background color of the figure<br>**TYPE**: `str or None`<br>**DEFAULT**: `None` |
 
 ---
 
