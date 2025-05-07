@@ -11,6 +11,7 @@ This API provides a function to create a streamgraph from `KEGGaNOG` multi-sampl
 | `df` | Input data as a pandas DataFrame <br>**TYPE**: `pd.DataFrame` |
 | `figsize` | Size of the figure (width, height)<br>**TYPE**: `Tuple[int, int]`<br>**DEFAULT**: `(14, 7)` |
 | `cmap` | Colormap name (e.g. `"tab20"`) or list of HEX colors for groups<br>**TYPE**: `str or List[str]`<br>**DEFAULT**: `"tab20"` |
+| `fill_alpha` | Transparency of the filled area<br>**TYPE**: `float`<br>**DEFAULT**: `1.0` |
 | `edgecolor` | Outline color for each stacked area (group layer)<br>**TYPE**: `str or None`<br>**DEFAULT**: `None` |
 | `edge_linewidth` | Width of group layer outlines<br>**TYPE**: `float`<br>**DEFAULT**: `0.3` |
 | `title` | Plot title<br>**TYPE**: `str or None`<br>**DEFAULT**: `None` |
@@ -28,6 +29,12 @@ This API provides a function to create a streamgraph from `KEGGaNOG` multi-sampl
 | `ylabel_color` | Font color of y-axis label<br>**TYPE**: `str`<br>**DEFAULT**: `"black"` |
 | `ylabel_weight` | Font weight of y-axis label<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"` |
 | `ylabel_style` | Font style of y-axis label<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"` |
+| `xticks_rotation` | Rotation angle of x-axis tick labels<br>**TYPE**: `float`<br>**DEFAULT**: `45.0` |
+| `xticks_ha` | Horizontal alignment of x-axis tick labels<br>**TYPE**: `str`<br>**DEFAULT**: `"center"` |
+| `xticks_fontsize` | Font size of x-axis tick labels<br>**TYPE**: `float`<br>**DEFAULT**: `12.0` |
+| `xticks_color` | Font color of x-axis tick labels<br>**TYPE**: `str`<br>**DEFAULT**: `"black"` |
+| `xticks_weight` | Font weight of x-axis tick labels<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"` |
+| `xticks_style` | Font style of x-axis tick labels<br>**TYPE**: `str`<br>**DEFAULT**: `"normal"` |
 | `grid` | Whether to show grid lines<br>**TYPE**: `bool`<br>**DEFAULT**: `True` |
 | `grid_linestyle` | Grid line style (e.g. `"--"`)<br>**TYPE**: `str`<br>**DEFAULT**: `"--"` |
 | `grid_alpha` | Transparency of grid lines<br>**TYPE**: `float`<br>**DEFAULT**: `0.7` |
@@ -35,7 +42,7 @@ This API provides a function to create a streamgraph from `KEGGaNOG` multi-sampl
 | `legend_loc` | Legend position keyword <br>**TYPE**: `str`<br>**DEFAULT**: `"upper left"` |
 | `legend_bbox` | Manual legend box anchor <br>**TYPE**: `Tuple[float, float]`<br>**DEFAULT**: `(1.05, 1)` |
 | `show_legend` | Whether to display legend<br>**TYPE**: `bool`<br>**DEFAULT**: `True` |
-
+| `background_color` | Background color of the figure<br>**TYPE**: `str or None`<br>**DEFAULT**: `None` |
 
 ---
 
