@@ -40,6 +40,7 @@ radarplot(df, pathways, ...)
 | `legend_loc` | Legend position keyword<br>**TYPE**: `str`<br>**DEFAULT**: `"upper right"` |
 | `legend_bbox` | Manual legend box anchor<br>**TYPE**: `Tuple[float, float] or None`<br>**DEFAULT**: `None` |
 | `show_legend` | Whether to display legend<br>**TYPE**: `bool`<br>**DEFAULT**: `True` |
+| `background_color` | Background color of the figure<br>**TYPE**: `str or None`<br>**DEFAULT**: `None` |
 
 ---
 
