@@ -3,7 +3,7 @@
 ## INSTALLATION
 
 ```bash
-conda create -n kegganog
+conda create -n kegganog pip -y
 conda activate kegganog
 pip install kegganog
 ```
