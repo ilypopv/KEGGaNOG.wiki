@@ -22,7 +22,7 @@ heatmap(df, ...)
 |-----------|-------------|
 | `df` | Input data as a pandas DataFrame<br>**TYPE**: `pd.DataFrame` |
 | `figsize` | Size of the heatmap figure (width, height)<br>**TYPE**: `Tuple[int, int]`<br>**DEFAULT**: `(10, 10)` |
-| `color` | Colormap name<br>**TYPE**: `str`<br>**DEFAULT**: `"YlGnBu"` |
+| `color` | Colormap name<br>**TYPE**: `str`<br>**DEFAULT**: `"Blues"` |
 | `group` | Enable grouped heatmap layout<br>**TYPE**: `bool`<br>**DEFAULT**: `False` |
 | `sample_name` | Name of a single sample to create per-sample heatmap (used in `single` mode only)<br>**TYPE**: `str or None`<br>**DEFAULT**: `None` |
 | `annot` | Annotate cells with values (used in `single` mode only)<br>**TYPE**: `bool`<br>**DEFAULT**: `False` |
