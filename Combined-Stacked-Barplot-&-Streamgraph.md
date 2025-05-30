@@ -18,7 +18,7 @@ kgnstbar = kgn.stacked_barplot(
     background_color=None
     )
 
-# Save the figure using `transparent=True`
+# Save the figure using `transparent= False `
 kgnstbar.savefig("kgnstbar.png", transparent=False)
 kgnstbar.plotfig()
 ```
