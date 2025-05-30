@@ -86,8 +86,8 @@ bottom.show()
 from PIL import Image
 
 # Load both images as RGBA
-bottom = Image.open("imgs/kgnstream.png").convert("RGBA")
-top    = Image.open("imgs/kgnstbar.png").convert("RGBA")
+bottom = Image.open("kgnstream.png").convert("RGBA")
+top    = Image.open("kgnstbar.png").convert("RGBA")
 
 # Paste the top image over the bottom using its own alpha channel
 bottom.paste(top, (0, 0), top)
