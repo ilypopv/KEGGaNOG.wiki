@@ -11,6 +11,7 @@ This API provides a function to create a stacked bar plot from `KEGGaNOG` multi-
 | `df` | Input data as a pandas DataFrame <br>**TYPE**: `pd.DataFrame` |
 | `figsize` | Size of the figure (width, height)<br>**TYPE**: `Tuple[int, int]`<br>**DEFAULT**: `(14, 7)` |
 | `cmap` | Colormap name (e.g. `"tab20"`) or list of HEX colors for pathway groups<br>**TYPE**: `str or List[str]`<br>**DEFAULT**: `"tab20"` |
+| `bar_width` | Width parameter for sample<br>**TYPE**: `float`<br>**DEFAULT**: `0.6` |
 | `edgecolor` | Color of the edges around each stacked area<br>**TYPE**: `str`<br>**DEFAULT**: `"black"` |
 | `edge_linewidth` | Line width of group borders in each stacked bar<br>**TYPE**: `float`<br>**DEFAULT**: `0.3` |
 | `title` | Plot title<br>**TYPE**: `str or None`<br>**DEFAULT**: `None` |
