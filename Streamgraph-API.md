@@ -10,6 +10,7 @@ This API provides a function to create a streamgraph from `KEGGaNOG` multi-sampl
 |-----------|-------------|
 | `df` | Input data as a pandas DataFrame <br>**TYPE**: `pd.DataFrame` |
 | `figsize` | Size of the figure (width, height)<br>**TYPE**: `Tuple[int, int]`<br>**DEFAULT**: `(14, 7)` |
+| `bar_width` | Width parameter for sample<br>**TYPE**: `float`<br>**DEFAULT**: `0.6` |
 | `cmap` | Colormap name (e.g. `"tab20"`) or list of HEX colors for groups<br>**TYPE**: `str or List[str]`<br>**DEFAULT**: `"tab20"` |
 | `fill_alpha` | Transparency of the filled area<br>**TYPE**: `float`<br>**DEFAULT**: `1.0` |
 | `edgecolor` | Outline color for each stacked area (group layer)<br>**TYPE**: `str or None`<br>**DEFAULT**: `None` |
@@ -90,7 +91,7 @@ kgnstream.plotfig()
 
 **Sample output**:
 
-![kgnstream_OLD](https://github.com/user-attachments/assets/ba0f5003-a287-4fd6-ad95-1b413ecc6c94)
+![kgnstream_OLD](https://github.com/user-attachments/assets/e82654fc-478a-4233-8478-f2c69ee4a1a6)
 
 To save the plot:
 
