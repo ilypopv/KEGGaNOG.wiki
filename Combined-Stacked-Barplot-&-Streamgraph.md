@@ -55,7 +55,7 @@ kgnstream.plotfig()
 
 **Sample output:**
 
-![kgnstream_OLD](https://github.com/user-attachments/assets/c869ccd2-86d9-4966-83fd-5daeb48984b6)
+![kgnstream_OLD](https://github.com/user-attachments/assets/833475fa-7d6a-4301-a441-3451a33320fa)
 
 ## Step 3: Create combined figure
 
@@ -78,7 +78,7 @@ bottom.show()
 
 **Sample output:**
 
-![combined_final_OLD](https://github.com/user-attachments/assets/8ed41618-6107-499a-babb-05fb0c7c1e5b)
+![combined_final_OLD](https://github.com/user-attachments/assets/d1ed44d1-98af-4ce9-bc5f-9298e8e394b9)
 
 ### With white background
 
@@ -104,4 +104,4 @@ white_bg.show()
 
 **Sample output:**
 
-![combined_white_OLD](https://github.com/user-attachments/assets/f910ae87-e97a-420a-87d1-9b022ef690db)
+![combined_white_OLD](https://github.com/user-attachments/assets/6059da3c-4b74-47a2-af1c-427180f44845)
